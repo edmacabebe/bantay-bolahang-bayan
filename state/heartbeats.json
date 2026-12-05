@@ -1,1 +1,1 @@
-{"evening":{"finished_at":"2026-12-05T05:59:15.722223+08:00","operational_date":"2026-12-04","status":"pending_source"},"morning":{"finished_at":"2026-12-05T12:17:56.341952+08:00","operational_date":"2026-12-05","status":"historical_fallback"}}
+{"evening":{"finished_at":"2026-12-06T05:52:42.233117+08:00","operational_date":"2026-12-05","status":"pending_source"},"morning":{"finished_at":"2026-12-05T12:17:56.341952+08:00","operational_date":"2026-12-05","status":"historical_fallback"}}
